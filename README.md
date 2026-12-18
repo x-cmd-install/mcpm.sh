@@ -37,22 +37,22 @@ Total: **125,901** lines of code across **518** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,035 · **Forks**: 261 · **Open issues**: 208 · **Contributors**: 44
+- **Stars**: 1,035 · **Forks**: 267 · **Open issues**: 210 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 195 · **Open PRs**: 199 · **Closed issues**: 78 · **Open issues**: 130 · **Commits**: 376
+- **Releases**: 57 · **Merged PRs**: 195 · **Open PRs**: 206 · **Closed issues**: 78 · **Open issues**: 132 · **Commits**: 376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 3 | 85 | 1 | 32 | 5 |
-| last60d | 2026-10-18 | 1 | 3 | 127 | 2 | 69 | 5 |
-| 90d | 2026-09-18 | 1 | 13 | 155 | 2 | 85 | 14 |
-| last180d | 2026-06-20 | 1 | 13 | 179 | 6 | 101 | 14 |
-| 360d | 2025-12-22 | 6 | 23 | 198 | 14 | 110 | 27 |
-| last720d | 2024-12-27 | 57 | 195 | 199 | 78 | 130 | 376 |
+| 30d | 2026-11-18 | 1 | 3 | 93 | 1 | 33 | 5 |
+| last60d | 2026-10-19 | 1 | 3 | 134 | 1 | 70 | 5 |
+| 90d | 2026-09-19 | 1 | 12 | 162 | 2 | 87 | 14 |
+| last180d | 2026-06-21 | 1 | 13 | 186 | 6 | 103 | 14 |
+| 360d | 2025-12-23 | 6 | 23 | 205 | 14 | 112 | 27 |
+| last720d | 2024-12-28 | 57 | 195 | 206 | 78 | 132 | 376 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcpm.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:18:49Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:39:38Z._
