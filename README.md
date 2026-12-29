@@ -14,12 +14,12 @@ x install mcpm.sh
 
 ## Code insight
 
-Total: **125,901** lines of code across **518** files in the top 5 languages.
+Total: **144,199** lines of code across **711** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 105,490 | 0 | 1 | 393 |
-| Python | 16,929 | 1,805 | 4,073 | 116 |
+| Json | 123,378 | 0 | 1 | 582 |
+| Python | 17,339 | 1,818 | 4,139 | 120 |
 | Yaml | 2,300 | 4 | 739 | 2 |
 | Html | 564 | 26 | 46 | 6 |
 | Bash | 182 | 24 | 31 | 1 |
@@ -33,26 +33,26 @@ Total: **125,901** lines of code across **518** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.16.0` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 1,037 · **Forks**: 284 · **Open issues**: 239 · **Contributors**: 44
+- **Stars**: 1,038 · **Forks**: 296 · **Open issues**: 243 · **Contributors**: 205
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 195 · **Open PRs**: 223 · **Closed issues**: 79 · **Open issues**: 160 · **Commits**: 376
+- **Releases**: 57 · **Merged PRs**: 379 · **Open PRs**: 53 · **Closed issues**: 84 · **Open issues**: 159 · **Commits**: 560
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 92 | 0 | 57 | 0 |
-| last60d | 2026-10-28 | 1 | 3 | 140 | 1 | 89 | 5 |
-| 90d | 2026-09-28 | 1 | 10 | 179 | 2 | 113 | 14 |
-| last180d | 2026-06-30 | 1 | 13 | 202 | 7 | 131 | 14 |
-| 360d | 2026-01-01 | 5 | 23 | 221 | 15 | 140 | 27 |
-| last720d | 2025-01-06 | 57 | 195 | 223 | 79 | 160 | 376 |
+| 30d | 2026-11-29 | 0 | 86 | 15 | 1 | 58 | 184 |
+| last60d | 2026-10-30 | 1 | 123 | 30 | 3 | 89 | 189 |
+| 90d | 2026-09-30 | 1 | 168 | 34 | 6 | 113 | 198 |
+| last180d | 2026-07-02 | 1 | 191 | 37 | 12 | 130 | 198 |
+| 360d | 2026-01-03 | 5 | 207 | 51 | 20 | 138 | 211 |
+| last720d | 2025-01-08 | 57 | 379 | 53 | 84 | 159 | 560 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcpm.sh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:04:58Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:27:24Z._
