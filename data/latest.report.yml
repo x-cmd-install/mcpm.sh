@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.16.0"
   latestRelease: "v2.16.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:19:00Z
+  collectedAt: 2027-01-02T06:50:09Z
 timeline:
   created: 2025-03-21
   lastCommit: 2026-12-28
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-25
   lastPrerelease: 
 popularity:
-  star: 1039
+  star: 1040
   watcher: 9
-  fork: 312
+  fork: 318
   release: 57
   contributor: 204
-  pullRequest: 502
-  issue: 254
+  pullRequest: 508
+  issue: 259
 language:
   Python: 877957
   HTML: 113305
@@ -33,63 +33,63 @@ language:
 totalBytes: 1011829
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 74
-    openPR: 41
+    mergedPR: 70
+    openPR: 47
     closedIssue: 1
-    openIssue: 66
+    openIssue: 70
     commit: 184
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
-    mergedPR: 121
-    openPR: 55
+    mergedPR: 120
+    openPR: 61
     closedIssue: 3
-    openIssue: 97
+    openIssue: 100
     commit: 189
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
-    mergedPR: 163
-    openPR: 60
+    mergedPR: 162
+    openPR: 66
     closedIssue: 6
-    openIssue: 121
+    openIssue: 126
     commit: 198
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 190
-    openPR: 63
-    closedIssue: 12
-    openIssue: 141
+    openPR: 69
+    closedIssue: 11
+    openIssue: 146
     commit: 198
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 5
-    mergedPR: 206
-    openPR: 77
-    closedIssue: 20
-    openIssue: 149
+    mergedPR: 205
+    openPR: 83
+    closedIssue: 19
+    openIssue: 154
     commit: 211
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 57
     mergedPR: 378
-    openPR: 79
+    openPR: 85
     closedIssue: 84
-    openIssue: 170
+    openIssue: 175
     commit: 560
 total:
   release: 57
   mergedPR: 378
-  openPR: 79
+  openPR: 85
   closedIssue: 84
-  openIssue: 170
+  openIssue: 175
   commit: 560
 ---
 path: /home/runner/.x-repo/github.com/pathintegral-institute/mcpm.sh
-collectedAt: 2027-01-01T07:19:01Z
+collectedAt: 2027-01-02T06:50:11Z
 loc:
   Json:
     code: 123378
